@@ -1,0 +1,6 @@
+services:
+  employee-app:
+    build: ./application
+    container_name: employee-compose-app
+    ports:
+      - "5003:5000"
