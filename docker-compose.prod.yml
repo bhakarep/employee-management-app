@@ -1,0 +1,12 @@
+services:
+  employee-app:
+    build:
+      context: ./application
+      dockerfile: Dockerfile
+
+    container_name: employee-management-container
+
+    ports:
+      - "80:5000"
+
+    restart: unless-stopped
